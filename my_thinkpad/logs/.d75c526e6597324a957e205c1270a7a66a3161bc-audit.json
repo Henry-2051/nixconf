@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/home/quartz/sync/mod_nixconf/my_thinkpad/logs/.d75c526e6597324a957e205c1270a7a66a3161bc-audit.json",
+    "files": [
+        {
+            "date": 1770137518372,
+            "name": "/home/quartz/sync/mod_nixconf/my_thinkpad/logs/meiliSync-2026-02-03.log",
+            "hash": "c78f4e5df347edcd92034750b64ba1fa31ca50d2e002e5c1a6de859b6c40d3da"
+        }
+    ],
+    "hashType": "sha256"
+}

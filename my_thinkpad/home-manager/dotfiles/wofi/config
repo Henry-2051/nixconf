@@ -1,0 +1,31 @@
+# mode & placement
+show=drun
+# location=top
+width=700
+lines=10
+columns=1
+dynamic_lines=false
+
+# icons
+allow_images=true
+image_size=36
+
+# search & UX
+insensitive=true
+hide_scroll=true
+
+# terminal
+term=kitty
+browser=brave
+
+# keybinds (vim-ish)
+key_up=Ctrl-k
+key_down=Ctrl-j
+key_left=Ctrl-h
+key_right=Ctrl-l
+key_submit=Return
+key_forward=Tab
+key_backward=Shift-ISO_Left_Tab
+
+# stylesheet
+style=/home/tony/.config/wofi/style.css

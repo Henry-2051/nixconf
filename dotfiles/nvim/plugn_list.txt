@@ -1,0 +1,26 @@
+dashboard-nvim
+flash.nvim ?
+grug-far.nvim ?
+lazydev.nvim
+lsp_lines.nvim
+nvim-lspconfig
+mason-lspconfig
+mini.nvim
+ - ai
+ - icons
+ - pairs
+ - surround
+neotree
+neorg
+persistence.nvim
+nui.nvim ? lib
+nvim-nio ? lib
+nvim-lint ? maybe not
+nvim-snippets
+oil.nvim
+nvim-treesitter-objects
+telescope-fzf-native
+telescope-ui-select
+todo-comments
+trouble.nvim
+vim-tmux-navigator

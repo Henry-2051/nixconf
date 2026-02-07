@@ -1,0 +1,10 @@
+* keymappings
+** nvim-tree
+   21/09/2024
+   :help nvim-tree-mappings-default
+   this command will show all the default mappings
+* coding setup
+** ui / long debug messages off the screen
+   21/09/2024
+   possible solution for lines of text extending off the screen
+   https://www.reddit.com/r/neovim/comments/13l3kwn/viewing_long_lsp_errors/

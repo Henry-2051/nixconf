@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/home/quartz/sync/mod_nixconf/my_thinkpad/logs/.46ac247e7f633a2162b29a1d857995f62b1d9fc8-audit.json",
+    "files": [
+        {
+            "date": 1770137518370,
+            "name": "/home/quartz/sync/mod_nixconf/my_thinkpad/logs/error-2026-02-03.log",
+            "hash": "c20b36c86a71844c3846c9f39b891e395c4500e9b211065888ed4d77f0bb232b"
+        }
+    ],
+    "hashType": "sha256"
+}
